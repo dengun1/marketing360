@@ -39,8 +39,8 @@ team execution plan. Every recommendation is tagged P1 / P2 / P3.
 ### Claude Code (plugin)
 
 ```
-/plugin marketplace add denizgunay-rck/marketing-360
-/plugin install marketing-360@marketing-360
+/plugin marketplace add dengun1/marketing360
+/plugin install marketing-360@marketing360
 ```
 
 ### Claude Desktop and claude.ai
