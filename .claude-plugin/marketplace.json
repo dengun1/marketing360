@@ -1,0 +1,13 @@
+{
+  "name": "marketing-360",
+  "owner": {
+    "name": "denizgunay-rck"
+  },
+  "plugins": [
+    {
+      "name": "marketing-360",
+      "source": "./",
+      "description": "Full-stack marketing strategy for any product: intake, market research, 10 analysis modules, a report and a 30-day team plan."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.DS_Store
+marketing-360/
+*.zip
+.env*
+*.db
+.superpowers/
