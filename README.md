@@ -34,6 +34,46 @@ extra API key needed.
 **Deliverables:** a full report, a one-page executive summary and, if you want it, a 30-day
 team execution plan. Every recommendation is tagged P1 / P2 / P3.
 
+## Strategy Council (second skill)
+
+`strategy-council` decides the strategy for the whole company, not only marketing. Ten
+expert roles debate seven verticals in written rounds until they reach a final decision:
+
+| Vertical | Lead (school of thought) |
+|---|---|
+| V1 Value proposition & positioning by ICP | Positioning Lead (Dunford, Moore, JTBD) |
+| V2 Packaging & pricing | Pricing Lead (Ramanujam / Simon-Kucher, Campbell) |
+| V3 Product requirements & roadmap | CPO (Cagan, Torres, RICE) |
+| V4 Branding | Brand Lead (Neumeier, Byron Sharp, archetypes) |
+| V5 GTM & sales | CRO (Winning by Design, Balfour's four fits, PLG) |
+| V6 Website: messaging, structure, copy | Conversion Lead (Copyhackers, CXL, NN/g) |
+| V7 Business plan | CFO (Skok SaaS metrics, Business Model Canvas, 3-year P&L) |
+
+The **Chair (CEO)**, a **Skeptical Customer** for each ICP and a **Red Team** (investor and
+strongest competitor) challenge every vertical.
+
+How it stays consistent and honest:
+- **One canon:** a single source of truth for ICPs, prices, tiers, funnel rates and key
+  numbers. Every file uses the same values, and a consistency audit must pass before the final
+  files are written.
+- **Real challenges:** every vertical receives at least two critical or major challenges.
+  Every response has to show what changed, or bring evidence for rejecting the challenge.
+- **A clear end:** at most two extra rounds, then the Chair rules. The decision log records
+  each ruling, the dissent, the confidence level and what evidence would reverse it.
+
+What you get, in `strategy-council/<product>-<date>/`:
+1. `10-executive-summary.md`: the seven decisions, whether the goal is reachable, what the
+   debate changed, top risks and the first 30 days
+2. `verticals/v1…v7`: per-vertical breakdowns, from the strategic choice down to executable
+   detail (copy, prices, user stories, P&L), split by ICP
+3. `20-correlation-map.md`: dependency matrix, Mermaid graph, golden thread, trade-offs and
+   change-impact scenarios
+4. The full debate in `rounds/`, plus `decision-log.md` and `02-canon.md`
+
+Try: "Run the strategy council on examples/sample-brief.md". Use "quick" for a run without web
+research, or name the verticals you want to focus on. If you already ran Marketing 360 for the
+same product, the council reuses its research.
+
 ## Install
 
 ### Claude Code (plugin)
@@ -47,14 +87,15 @@ team execution plan. Every recommendation is tagged P1 / P2 / P3.
 
 1. Download this repo (Code → Download ZIP) and unzip it.
 2. Zip the `skills/marketing-360` folder on its own, so the zip contains the `marketing-360`
-   folder with `SKILL.md` inside.
-3. In Claude, open Settings → Capabilities → Skills and upload the zip.
+   folder with `SKILL.md` inside. Do the same for `skills/strategy-council`.
+3. In Claude, open Settings → Capabilities → Skills and upload each zip.
 
 Skills need code execution and file creation enabled in your Claude settings.
 
 ### OpenAI Codex
 
-Copy the `skills/marketing-360` folder into a Codex skills directory:
+Copy the `skills/marketing-360` and `skills/strategy-council` folders into a Codex skills
+directory:
 
 - for you, in every project: `~/.agents/skills/marketing-360`
 - for one repository: `<repo>/.agents/skills/marketing-360`
@@ -112,6 +153,10 @@ accounts.
 skills/marketing-360/
   SKILL.md               the workflow
   references/            intake, research, integrations, 10 modules, report, team plan
+skills/strategy-council/
+  SKILL.md               the council workflow
+  references/            roles, debate protocol, canon, research 2A–2H, 7 verticals,
+                         correlation map, executive summary
 examples/                a fictional product brief to try
 ```
 

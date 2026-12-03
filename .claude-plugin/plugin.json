@@ -1,11 +1,21 @@
 {
   "name": "marketing-360",
-  "version": "1.0.0",
-  "description": "Full-stack marketing strategy for any product: intake, market research, 10 analysis modules (market, personas, positioning, value prop, GTM, content, sales, launch, metrics, alignment), a report and a 30-day team plan.",
+  "version": "1.1.0",
+  "description": "Marketing and product strategy skills. marketing-360: intake, market research, 10 marketing modules, report and 30-day team plan. strategy-council: ten expert roles debate and decide positioning by ICP, pricing and packaging, product roadmap, branding, GTM and sales, website and business plan, with a summary, per-vertical breakdowns and a correlation map.",
   "author": {
     "name": "dengun1"
   },
   "license": "MIT",
   "repository": "https://github.com/dengun1/marketing360",
-  "keywords": ["marketing", "go-to-market", "positioning", "strategy", "skills"]
+  "keywords": [
+    "marketing",
+    "go-to-market",
+    "positioning",
+    "strategy",
+    "skills",
+    "pricing",
+    "product-roadmap",
+    "branding",
+    "business-plan"
+  ]
 }
