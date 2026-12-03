@@ -15,12 +15,17 @@ Order:
    > Confidential — internal use only
    ```
 2. Table of contents (links to each section below)
-3. Product Brief — contents of `00-brief.md`
-4. Modules M01 → M10 — contents of `m01-…md` … `m10-…md`, in order (in `module` mode, only the
-   modules that were run)
-5. Appendix: Market Research — contents of `01-research.md`
-6. Data sources and estimates — which numbers came from connected tools or cited sources, and
+3. Board Handshake — contents of `board/handshake.md` (the plan the whole board signed)
+4. Product Brief — contents of `00-brief.md`
+5. Charter — contents of `02-charter.md`
+6. Modules M01 → M10 — contents of `m01-…md` … `m10-…md`, in order, each with its Execution
+   Annex and "Added by the Board" section (in `module` mode, only the modules that were run)
+7. Appendix: Board Resolutions — contents of `board/resolutions.md`
+8. Appendix: Market Research — contents of `01-research.md`
+9. Data sources and estimates — which numbers came from connected tools or cited sources, and
    which are estimates (see `integrations.md`)
+
+The full board sessions (`board/g1…g3`) stay as separate files; link to them.
 
 How to assemble:
 - **If you can run shell commands:** concatenate the files in that order (e.g. with `cat`),
@@ -51,6 +56,13 @@ Structure (use exactly these sections):
 What we're doing and why now · who we go after first and why · how we win (3 bets) ·
 what success looks like at 6 and 12 months · the biggest risk and how we manage it ·
 resources needed. (From M10's Executive Summary, tightened.)
+
+## What the Board Decided
+The joint resolution from `board/handshake.md` in 2–3 sentences, then:
+- the 3–5 most important changes the board made to the teams' proposals (BC → RES)
+- what the board added (legal steps, budget gates, owners, controls)
+- open conditions, each with owner and due date
+- any recorded dissent
 
 ## Top 5 Research Insights
 Numbered list. Each insight in 1-2 sentences. Make them non-obvious and specific.

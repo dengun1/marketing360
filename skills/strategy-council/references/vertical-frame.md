@@ -41,6 +41,16 @@ strategic choice, Level 2 its components, Level 3 the concrete detail someone ca
 ## 8. What the Council Changed
 The challenges that changed this vertical (CH-nn → what changed) and the dissent that
 remains, in 3–6 bullets.
+
+## 9. Added by the Board
+Every accepted `addition` (legal steps, controls, budget gates, hiring steps): what, why,
+who raised it, owner and due date. Also listed in section 4 Actions. If there is none, say
+"None".
+
+## 10. Sign-off
+| CEO | CFO | CLO | CMO | CPO | CRO | CTO | COO | CHRO |
+|---|---|---|---|---|---|---|---|---|
+(✓ or ✓c with the condition, copied from `board/handshake.md`)
 ```
 
 Rules:

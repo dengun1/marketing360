@@ -31,13 +31,52 @@ extra API key needed.
 | M09 | Metrics & Measurement: North Star, funnel metrics and benchmarks, dashboard, attribution |
 | M10 | Internal Alignment Guide: exec summary, product and sales briefs, brand voice, internal FAQ |
 
-**Deliverables:** a full report, a one-page executive summary and, if you want it, a 30-day
-team execution plan. Every recommendation is tagged P1 / P2 / P3.
+**Deliverables:** a full report, a one-page executive summary, the board's resolutions and
+handshake, and, if you want it, a 30-day team execution plan. Every recommendation is tagged
+P1 / P2 / P3.
+
+### Run like a company board
+
+Every module is written by a team: a C-level **sponsor**, a world-class **lead expert** for
+that discipline, and an **execution manager** who adds an Execution Annex (owner, dates,
+budget, dependencies, definition of done, KPI). A board of officers then reviews the work at
+four gates: G1 Foundation (research, M01–M02), G2 Strategy (M03–M05), G3 Execution
+(M06–M09) and G4 Handshake (M10 and the whole plan).
+
+| Officer | Challenges |
+|---|---|
+| CEO (Chair) | fit with the common goal, focus, trade-offs |
+| CFO | budget, ROI, CAC/payback, cash, realistic forecasts |
+| General Counsel | claims substantiation, comparative ads, pricing and trial terms, GDPR/KVKK/ePrivacy consent, endorsements, trademarks, sector rules |
+| CMO · CPO · CRO | message coherence · product truth · pipeline and revenue |
+| CTO/CISO · COO · CHRO | tracking and security · execution capacity · people and hiring |
+| Customer Advocate · Independent Director | the buyer's view · red team |
+
+Officers raise objections, questions, risks and **additions**. An accepted addition, such as
+a legal review step, a consent flow or a budget gate, is written into the module with an
+owner and a date. Each officer votes approve, approve with conditions, or block. Blocks are
+resolved or ruled on by the Chair, and any dissent is recorded. At G4 every officer signs the
+handshake: a joint resolution, a sign-off matrix, each officer's commitments, open conditions
+and standing risks. General Counsel flags risks to check; it is not legal advice.
+
+## Which skill does what
+
+| | `strategy-council` | `marketing-360` |
+|---|---|---|
+| Decides | positioning by ICP, pricing and packaging, roadmap, brand, GTM, website, business plan | marketing execution: research, personas, messaging, content and campaigns, sales enablement, launch, metrics |
+| Board | debates and signs the company strategy | reviews marketing work at four gates |
+| Works together | run it first | reads the council's signed canon as fixed inputs and doesn't re-decide it |
+
+Both end with an **audience pack** in `pack/`:
+- `team-plan.md`: the 30-day execution plan for the team
+- `investor-memo.md`: narrative, market, unit economics, the ask
+- `board-pack.md`: decisions requested, resolutions, KPIs, risks, commitments
 
 ## Strategy Council (second skill)
 
-`strategy-council` decides the strategy for the whole company, not only marketing. Ten
-expert roles debate seven verticals in written rounds until they reach a final decision:
+`strategy-council` decides the strategy for the whole company, not only marketing. Expert
+roles sitting as a board debate seven verticals in written rounds until they reach a final
+decision:
 
 | Vertical | Lead (school of thought) |
 |---|---|
@@ -50,7 +89,8 @@ expert roles debate seven verticals in written rounds until they reach a final d
 | V7 Business plan | CFO (Skok SaaS metrics, Business Model Canvas, 3-year P&L) |
 
 The **Chair (CEO)**, a **Skeptical Customer** for each ICP and a **Red Team** (investor and
-strongest competitor) challenge every vertical.
+strongest competitor) challenge every vertical. So do the board officers General Counsel,
+COO, CTO/CISO and CHRO. The plan is final only when the whole board signs the handshake.
 
 How it stays consistent and honest:
 - **One canon:** a single source of truth for ICPs, prices, tiers, funnel rates and key
@@ -122,8 +162,9 @@ Just ask. The skill triggers on marketing strategy requests.
 
 Try it on the fictional product in [`examples/sample-brief.md`](examples/sample-brief.md).
 
-The skill stops twice for you: to confirm the product brief, and after the research. Say "run
-straight through" if you don't want to be asked. When your assistant can write files, results
+At the start, the skill asks whatever it still needs in one message: up to 10 short questions,
+each answerable in one sentence. It then stops twice: to confirm the product brief, and after
+the research. Say "run straight through" if you don't want to be asked. When your assistant can write files, results
 go to `marketing-360/<product>-<date>/` in your working directory, one file per section.
 
 It answers in the language you write in.

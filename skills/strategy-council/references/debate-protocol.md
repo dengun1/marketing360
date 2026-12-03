@@ -60,6 +60,15 @@ Read all seven papers. Then write challenges, role by role, in `rounds/r2-challe
 | V1 Positioning | V5 GTM | is the beachhead the ICP with the strongest fit? |
 | C2 Skeptical Customer | all | per ICP: would I switch, at this price, now? |
 | C3 Red Team | all | riskiest assumptions, defensibility, optimistic numbers |
+| General Counsel | all | claims, pricing and trial terms, consent, trademarks, sector and market-entry rules |
+| COO | V3, V5, V7 | can the team, processes and vendors deliver this on these dates? |
+| CTO / CISO | V3, V6 | technical feasibility, tracking and data, security and privacy |
+| CHRO | V5, V7 | do the hires, roles and incentives exist, and are they budgeted? |
+
+A challenge can also be an **addition**: a step, control or flow the vertical must add (a
+legal review, a consent flow, a budget gate, a hiring step). Mark it `· addition` after the
+grade. An accepted addition goes into the vertical's decisions and its final file's actions,
+with an owner and a date.
 
 **Quota:** every vertical receives at least two challenges graded critical or major. A round
 in which a vertical gets none is not finished: the Red Team adds them.
@@ -141,8 +150,16 @@ and against each other. Write the result in `rounds/audit.md` as a checklist:
 Fix every failed item in the source decision, then re-check. The audit passes only when every
 box is ticked.
 
+## Board handshake
+
+Once the audit passes, the full board (`board.md`) holds the final session on all seven
+verticals together. It confirms that they serve the canon's goal, votes on each vertical, and
+writes `board/handshake.md` with the joint resolution, the sign-off matrix (rows V1–V7), each
+officer's commitments, open conditions, standing risks and the review cadence. A block at
+this stage goes back to the owning lead for one more response loop, then the Chair rules.
+
 ## Stopping rule
 
 The debate ends when: no critical challenge is open, the Chair has ruled on every contested
-decision, and the audit passes. Do not stop earlier, and do not run more than two extra
+decision, the audit passes, and the handshake's sign-off matrix is complete. Do not stop earlier, and do not run more than two extra
 rounds; the Chair's ruling ends a stalemate.

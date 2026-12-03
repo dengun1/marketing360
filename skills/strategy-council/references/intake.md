@@ -14,7 +14,9 @@ Never invent information. Leave a field empty rather than guess.
 
 ## Critical fields
 
-Ask about these if empty, at most 3 numbered questions per message, specific to the product:
+Ask about every empty field below in one message: at most 10 numbered questions, each
+specific to the product and answerable in one sentence (offer a likely answer the user can
+just confirm). Skip what the user already gave you.
 
 1. Product name, what it does, the core problem
 2. Stage (concept / MVP / launched / scaling) and current traction (customers, revenue,
@@ -25,7 +27,7 @@ Ask about these if empty, at most 3 numbered questions per message, specific to 
 6. Target markets / geographies
 7. The company's goal for 12 months (and 36 months if known)
 
-Strongly useful (ask once, in one message, and accept "don't know"):
+Strongly useful (in the same message, if the 10-question limit allows; accept "don't know"):
 
 8. Team size and roles; whether there is a sales team
 9. Funding raised, monthly burn or budget, runway

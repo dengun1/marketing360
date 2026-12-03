@@ -1,13 +1,14 @@
 ---
 name: strategy-council
-description: Use when the user wants a complete product or company strategy decided across several areas at once, such as value proposition and positioning by ICP, packaging and pricing, product requirements and roadmap, branding, GTM and sales, website messaging and copy, or a business plan with financials. Also use when they ask for experts or a board to debate or challenge a strategy, or for an overall summary, per-area breakdowns and how the areas connect.
+description: Use when the user wants a complete product or company strategy decided across several areas at once, such as value proposition and positioning by ICP, packaging and pricing, product requirements and roadmap, branding, GTM and sales, website messaging and copy, or a business plan with financials. Also use when they ask for experts, C-levels or a board (including legal and finance) to debate, challenge and sign off a strategy, or for an overall summary, per-area breakdowns and how the areas connect.
 ---
 
 # Strategy Council
 
-A council of ten expert roles decides a product's strategy across seven verticals. The roles
-challenge each other in written rounds until a final ruling is reached. The result is one
-consistent strategy, not seven separate essays:
+A council of expert roles sits as a company board and decides a product's strategy across
+seven verticals. The roles challenge each other in written rounds until a final ruling is
+reached, the board adds whatever the plan is missing, and every officer signs off. The result
+is one consistent strategy, not seven separate essays:
 
 | # | Vertical | Lead |
 |---|---|---|
@@ -19,10 +20,24 @@ consistent strategy, not seven separate essays:
 | V6 | Website: messaging, structure, copy | Website & Conversion Lead |
 | V7 | Business plan | Business Plan Lead (CFO) |
 
-The challengers are the **Chair (CEO)**, the **Skeptical Customer** and the **Red Team**. Every
-role is defined in `references/council.md`.
+The challengers are the **Chair (CEO)**, the **Skeptical Customer** and the **Red Team**. The
+board officers **General Counsel**, **COO**, **CTO/CISO** and **CHRO** challenge too. Every role
+is defined in `references/council.md`, and the board's lenses and handshake are defined in
+`references/board.md`.
 
 Load each reference file only when you reach the step that needs it.
+
+## Scope: what this skill does and does not do
+
+This skill makes the **company-level decisions** and gets the board to sign them: who we
+serve, how we position, what we charge, what we build, who we are as a brand, how we go to
+market, what the website says, and whether the business adds up.
+
+It does **not** write marketing execution: content calendars, campaigns, email sequences,
+sales battlecards and scripts, launch-day playbooks, or marketing dashboards. Those belong to
+the `marketing-360` skill, which reads this council's canon and handshake as fixed inputs.
+When the user wants them, finish the council first, then suggest running `marketing-360` on
+the same product.
 
 ## Language
 
@@ -51,9 +66,11 @@ directory. Write every step to its file before starting the next one.
 02-canon.md            3 Canon (kept up to date until the end)
 rounds/                4 Debate: r1-v1…r1-v7, r2-challenges, r3-responses, (r4…), audit
 decision-log.md        5 Chair's rulings
+board/handshake.md     5 Board sign-off
 verticals/v1…v7-*.md   6 Final vertical breakdowns
 20-correlation-map.md  7 Correlations
 10-executive-summary.md 8 Summary
+pack/                  9 Audience pack: team-plan, investor-memo, board-pack
 ```
 
 **1. Intake.** Load `references/intake.md` and write `00-brief.md`. **Checkpoint:** show the
@@ -72,8 +89,10 @@ one position paper per vertical, using that vertical's reference file
 (challenges), Round 3 (responses) and any extra rounds, exactly as the protocol says. There
 is no checkpoint inside the debate.
 
-**5. Ruling.** As Chair, write `decision-log.md`, update the canon, then run the consistency
-audit (`rounds/audit.md`) until every box is ticked.
+**5. Ruling and handshake.** As Chair, write `decision-log.md` and update the canon. Run the
+consistency audit (`rounds/audit.md`) until every box is ticked. Then load
+`references/board.md` and hold the board handshake as `debate-protocol.md` describes, writing
+`board/handshake.md`.
 
 **6. Verticals.** Load `references/vertical-frame.md`. For each vertical, write
 `verticals/v<#>-<name>.md` in full depth: the shared frame plus the breakdown from that
@@ -83,8 +102,13 @@ vertical's reference file.
 
 **8. Summary.** Load `references/executive-summary.md` and write `10-executive-summary.md`.
 
-**Subagents:** if your host has them, run the seven Round 1 papers and the seven final vertical
-files as parallel subagents. Give each one its role block from `council.md`, its vertical
+**9. Audience pack.** Load `references/audience-pack.md` and write `pack/team-plan.md`,
+`pack/investor-memo.md` and `pack/board-pack.md` from the handshake, the vertical files and
+the canon. Write only the packs the user asked for, if they named some.
+
+**Subagents:** if your host has a subagent tool, use it. Run the seven Round 1 papers and the
+seven final vertical files as parallel subagents, so that each lead forms its position
+without seeing the others. Give each one its role block from `council.md`, its vertical
 reference, the frame where relevant, and the file paths it must read (brief, research, canon,
 decision log). Run the challenges, responses, rulings and audit yourself, because they need
 every paper at once.
@@ -102,6 +126,7 @@ summary. After each reply, ask the user to say "continue".
 | A debate that never ends | Up to two extra rounds, then the Chair rules and records any dissent |
 | Generic advice | Each role's "never lets pass" list, plus the rule that a sentence that fits any product gets cut |
 | Invented numbers | Every number has a source tag or is marked as an estimate, and V7 shows its arithmetic |
+| A plan that is legally risky or that no one can deliver | General Counsel, the COO, the CTO and the CHRO challenge every vertical; accepted additions become owned actions; the plan is finished only when the whole board has signed off |
 | A goal the plan cannot reach | V7 gives a plain verdict on whether the brief's goal is reachable, and the summary repeats it |
 
 ## Finish
@@ -113,5 +138,6 @@ End with a short message that covers:
 - the three P1 actions to take first
 - which numbers are estimates, and what data would sharpen them
 
-Then offer two follow-ups: a deeper dive on any one vertical, or re-running the council when a
+Then offer the follow-ups: run `marketing-360` on the same product to turn the signed strategy
+into marketing execution, take a deeper dive on any one vertical, or re-run the council when a
 canon value changes.

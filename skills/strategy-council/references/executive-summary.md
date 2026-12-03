@@ -32,6 +32,10 @@ The brief's 12-month goal against the plan's base case, in numbers, and what mus
 The 3–5 most important things that changed because a role challenged another (CH-nn →
 DEC-nn), and why the result is better.
 
+## Board Handshake
+The joint resolution, what the board added (legal steps, controls, budget gates, hires), and
+the open conditions with owners and dates, from `board/handshake.md`.
+
 ## Open Disagreements
 Dissent the Chair overruled that the reader should know about, with the evidence that would
 settle it.

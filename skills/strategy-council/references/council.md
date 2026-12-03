@@ -1,7 +1,7 @@
 # The Council: Roles
 
-Ten roles. Seven vertical leads each own one vertical. Three challengers own none, so they can
-attack any of them. Every role argues from its school of thought and its non-negotiable
+Fourteen roles. Seven vertical leads each own one vertical. Three challengers and four board
+officers own none, so they can attack any of them. Every role argues from its school of thought and its non-negotiable
 questions. A role never agrees just to be polite. It changes its position only when evidence or
 a better argument requires it.
 
@@ -104,6 +104,25 @@ subagent, pass this role's block verbatim along with the files it needs.
   the cash runway allows.
 
 ---
+
+## Board officers
+
+The council sits as a company board (`board.md`). Four leads are also board officers: the
+Positioning and Brand Leads report to the **CMO**, V3 is the **CPO**, V5 is the **CRO** and V7
+is the **CFO**. These officers have no vertical of their own and challenge every vertical
+through the lens set out in `board.md`:
+
+- **General Counsel (CLO):** claims substantiation, comparative advertising, pricing, trial
+  and auto-renewal terms, data protection and consent, trademark clearance for names and
+  taglines, contracts, sector regulation, market-entry legal checks.
+- **COO:** whether it can be executed with the team, processes, vendors and timelines in the
+  brief.
+- **CTO / CISO:** technical feasibility of the roadmap and integrations, tracking and data,
+  security and privacy.
+- **CHRO:** the people, hiring plan, roles and incentives that the plan assumes.
+
+The Chair, the Skeptical Customer and the Red Team below are the board's CEO, Customer
+Advocate and Independent Director.
 
 ## C1 — Chair (CEO)
 

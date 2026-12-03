@@ -1,7 +1,7 @@
 {
   "name": "marketing-360",
-  "version": "1.1.0",
-  "description": "Marketing and product strategy skills. marketing-360: intake, market research, 10 marketing modules, report and 30-day team plan. strategy-council: ten expert roles debate and decide positioning by ICP, pricing and packaging, product roadmap, branding, GTM and sales, website and business plan, with a summary, per-vertical breakdowns and a correlation map.",
+  "version": "1.2.0",
+  "description": "Marketing and product strategy run like a company board. marketing-360: expert teams write research and 10 marketing modules; C-level officers (CEO, CFO, General Counsel, CMO, CPO, CRO, CTO, COO, CHRO) challenge them at four gates and sign a final handshake. strategy-council: expert leads debate positioning by ICP, pricing and packaging, roadmap, branding, GTM and sales, website and business plan, with the same board sign-off.",
   "author": {
     "name": "dengun1"
   },
