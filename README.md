@@ -125,12 +125,16 @@ same product, the council reuses its research.
 
 ### Claude Desktop and claude.ai
 
-1. Download this repo (Code → Download ZIP) and unzip it.
-2. Zip the `skills/marketing-360` folder on its own, so the zip contains the `marketing-360`
-   folder with `SKILL.md` inside. Do the same for `skills/strategy-council`.
-3. In Claude, open Settings → Capabilities → Skills and upload each zip.
+1. Download the two ready-made zips. Don't unzip them.
+   - [marketing-360.zip](https://github.com/dengun1/marketing360/raw/main/dist/marketing-360.zip)
+   - [strategy-council.zip](https://github.com/dengun1/marketing360/raw/main/dist/strategy-council.zip)
+2. In Claude, open Settings → Capabilities and turn on code execution and file creation.
+3. On the same page, under Skills, choose Upload skill and upload each zip.
 
-Skills need code execution and file creation enabled in your Claude settings.
+On a Team or Enterprise plan, an admin can upload them once for the whole organisation.
+
+Maintainers: after changing a skill, rebuild the zips with `sh scripts/build-zips.sh` and commit
+`dist/`.
 
 ### OpenAI Codex
 
@@ -199,6 +203,7 @@ skills/strategy-council/
   references/            roles, debate protocol, canon, research 2A–2H, 7 verticals,
                          correlation map, executive summary
 examples/                a fictional product brief to try
+dist/                    upload-ready skill zips (built by scripts/build-zips.sh)
 ```
 
 ## License
